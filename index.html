@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRAKASH TUITION CLASSES</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#eef3ff;color:#111}
+header{background:linear-gradient(90deg,#002855,#005bea);color:#fff;padding:25px;text-align:center}
+header h1{font-size:48px}
+header p{font-size:20px;margin-top:10px}
+nav{background:#003d82;padding:15px;text-align:center;position:sticky;top:0;z-index:999}
+nav button{padding:12px 22px;border:none;border-radius:10px;margin:5px;font-weight:bold;cursor:pointer;background:#fff}
+.hero{background:url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;height:500px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;position:relative}
+.hero::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.hero-content{position:relative;z-index:2}
+.hero h2{font-size:60px;margin-bottom:20px}
+.hero p{font-size:24px;margin-bottom:25px}
+.hero button{padding:15px 35px;border:none;border-radius:12px;background:yellow;font-size:18px;font-weight:bold;cursor:pointer}
+.section{padding:60px 20px;text-align:center}
+.section h2{font-size:42px;color:#003d82;margin-bottom:35px}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
+.card{background:#fff;width:320px;padding:25px;border-radius:18px;box-shadow:0 0 15px rgba(0,0,0,.15)}
+.card img{width:100%;height:200px;object-fit:cover;border-radius:12px}
+.card h3{margin:15px 0;color:#004aad}
+.card button{padding:12px 22px;background:#004aad;color:#fff;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+.notice{background:#ffeb3b;padding:15px;font-size:22px;font-weight:bold;color:red}
+.gallery img{width:300px;height:220px;object-fit:cover;border-radius:15px;margin:10px}
+.popup{display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;width:360px;padding:25px;border-radius:20px;box-shadow:0 0 25px rgba(0,0,0,.4);z-index:9999;text-align:center}
+.popup input{width:95%;padding:12px;margin:10px;border-radius:10px;border:1px solid gray}
+.popup button{padding:12px 20px;margin-top:10px;border:none;border-radius:10px;cursor:pointer}
+.close{background:red;color:#fff}
+.payment-box{background:#f5faff;border:2px dashed #004aad;padding:15px;border-radius:15px;margin-top:15px}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
+footer{background:#000;color:#fff;text-align:center;padding:20px;font-size:18px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>PRAKASH TUITION CLASSES</h1>
+<p>Class 1st To 10th • Navodaya Preparation • Hindi Medium Students</p>
+</header>
+
+<nav>
+<button onclick="openLogin()">🔐 Login</button>
+<button onclick="openAdmission()">📝 Admission</button>
+<button onclick="openBatch()">💳 Paid Batch</button>
+<button onclick="openNotes()">📘 Notes</button>
+<button onclick="openBooks()">📚 Books</button>
+<button onclick="openVault()">🔒 Vault</button>
+<button onclick="openVideoVault()">🎥 Videos</button>
+<button onclick="openVideoCall()">📹 Video Call</button>
+</nav>
+
+<div class="hero">
+<div class="hero-content">
+<h2>Bright Future Starts Here ✨</h2>
+<p>Premium Coaching For School Students</p>
+<button onclick="openAdmission()">Take Admission</button>
+</div>
+</div>
+
+<div class="notice">
+<marquee>🔥 Admission Open • Mathematics Paid Batch Available • Free Physics Notes • Weekly Tests Every Sunday 🔥</marquee>
+</div>
+
+<section class="section">
+<h2>💳 Premium Paid Batch</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?q=80&w=1200&auto=format&fit=crop">
+<h3>Mathematics Classes</h3>
+<p><b>Teacher:</b> Ravi Prakash Shukla</p>
+<p><b>Price:</b> ₹500 Only</p>
+<p>✔ Recorded + Live Classes</p>
+<p>✔ PDF Notes</p>
+<p>✔ Weekly Tests</p>
+<p>✔ Doubt Support</p>
+<button onclick="openBatch()">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+<h3>Free Batch</h3>
+<p>Special Free Batch For Hindi Medium Students</p>
+<button onclick="joinFreeBatch()">Join Free Batch</button>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>📚 Study Books</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1200&auto=format&fit=crop">
+<h3>Physics Book</h3>
+<p>Complete Physics Guide</p>
+<button onclick="alert('Physics Book Opened 📘')">Open Book</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1200&auto=format&fit=crop">
+<h3>Mathematics Book</h3>
+<p>NCERT + Practice Questions</p>
+<button onclick="alert('Math Book Opened 📗')">Open Book</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=1200&auto=format&fit=crop">
+<h3>Biology Book</h3>
+<p>Easy Notes & Diagrams</p>
+<button onclick="alert('Biology Book Opened 📕')">Open Book</button>
+</div>
+</div>
+</section>
+
+<section class="section gallery">
+<h2>📸 Coaching Gallery</h2>
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop">
+</section>
+
+<section class="section">
+<h2>🏆 Weekly Toppers</h2>
+<div class="cards">
+<div class="card"><h3>👑 Rank 1</h3><p>Rohit Sharma - 98%</p></div>
+<div class="card"><h3>🥈 Rank 2</h3><p>Priya Singh - 95%</p></div>
+<div class="card"><h3>🥉 Rank 3</h3><p>Aman Verma - 93%</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>🎡 Lucky Reward System</h2>
+<div class="card" style="margin:auto">
+<p>Spin & Win Exciting Rewards</p>
+<button onclick="spinReward()">Spin Now</button>
+<h3 id="rewardText"></h3>
+</div>
+</section>
+
+<section class="section">
+<h2>📘 Physics Notes</h2>
+<div class="card" style="margin:auto">
+<p>Class 12th Physics Chapter Wise Notes PDF</p>
+<button onclick="openNotes()">Open Notes</button>
+</div>
+</section>
+
+<div class="popup" id="loginPopup">
+<h2>🔐 Student Login</h2>
+<input type="text" id="mobile" placeholder="Enter Mobile Number">
+<button onclick="sendOTP()">Send OTP</button>
+<div id="otpSection" style="display:none">
+<input type="number" id="otpInput" placeholder="Enter OTP">
+<button onclick="verifyOTP()">Verify OTP</button>
+<p id="timer"></p>
+</div>
+<button class="close" onclick="closeLogin()">Close</button>
+</div>
+
+<div class="popup" id="admissionPopup">
+<h2>📝 Admission Form</h2>
+<input type="text" id="studentName" placeholder="Student Name">
+<input type="text" id="studentClass" placeholder="Class">
+<input type="number" id="studentMobile" placeholder="Mobile Number">
+<button onclick="submitAdmission()">Submit Admission</button>
+<button class="close" onclick="closeAdmission()">Close</button>
+</div>
+
+<div class="popup" id="batchPopup">
+<h2>💳 Mathematics Paid Batch</h2>
+<div class="payment-box">
+<p><b>Teacher:</b> Ravi Prakash Shukla</p>
+<p><b>Amount:</b> ₹500</p>
+<p><b>UPI ID:</b> 9517821493@upi</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=upi://pay?pa=9517821493@upi&pn=Ravi%20Prakash%20Shukla&am=500&cu=INR" width="220">
+<p id="countdown" style="margin-top:10px;color:red;font-weight:bold"></p>
+<button onclick="payNow()">Pay Now</button>
+<button onclick="paymentSuccess()">I Have Paid</button>
+</div>
+<button class="close" onclick="closeBatch()">Close</button>
+</div>
+
+<div class="popup" id="notesPopup">
+<h2>📘 Physics Notes</h2>
+<p>Class 12th Physics Notes Ready</p>
+<button onclick="downloadNotes()">Download PDF</button>
+<button class="close" onclick="closeNotes()">Close</button>
+</div>
+
+<a href="https://wa.me/919517821493" target="_blank" class="whatsapp">💬 WhatsApp</a>
+
+<section class="section">
+<h2>🔒 Secure Document Vault</h2>
+<div class="card" style="margin:auto">
+<p>Upload Your Private Notes, PDFs & Documents</p>
+<br>
+<button onclick="openVault()">Open Vault</button>
+</div>
+</section>
+
+<div class="popup" id="videoVaultPopup">
+<h2>🎥 Video Upload Vault</h2>
+<p><b>Password Required</b></p>
+<input type="file" id="videoFile" accept="video/*">
+<button onclick="uploadVideo()">Upload Video</button>
+<div id="uploadedVideos" style="margin-top:15px"></div>
+<button class="close" onclick="closeVideoVault()">Close</button>
+</div>
+
+<div class="popup" id="videoCallPopup" style="width:90%;max-width:700px;">
+<h2>📹 Live Video Call</h2>
+<video id="localVideo" autoplay muted playsinline style="width:100%;border-radius:15px;background:black"></video>
+<br><br>
+<button onclick="startVideoCall()">Start Video Call</button>
+<button onclick="stopVideoCall()">Stop Call</button>
+<button class="close" onclick="closeVideoCall()">Close</button>
+<p style="margin-top:10px;color:red;font-weight:bold;">Demo Live Camera System Enabled ✅</p>
+</div>
+
+<div class="popup" id="vaultPopup">
+<h2>📂 Document Vault</h2>
+<p><b>Password Required</b></p>
+<input type="file" id="docFile">
+<button onclick="uploadDocument()">Upload Document</button>
+<div id="uploadedDocs" style="margin-top:15px"></div>
+<button class="close" onclick="closeVault()">Close</button>
+</div>
+
+<footer>
+© 2026 PRAKASH TUITION CLASSES | All Rights Reserved
+</footer>
+
+<script>
+function openLogin(){document.getElementById('loginPopup').style.display='block';}
+function closeLogin(){document.getElementById('loginPopup').style.display='none';}
+
+let generatedOTP='';
+function sendOTP(){
+var m=document.getElementById('mobile').value;
+if(m.length!=10){alert('Enter Valid Mobile Number');return;}
+generatedOTP=Math.floor(1000+Math.random()*9000).toString();
+alert('Demo OTP: '+generatedOTP);
+document.getElementById('otpSection').style.display='block';
+var time=30;
+var x=setInterval(function(){
+document.getElementById('timer').innerHTML='OTP Expires In '+time+' sec';
+time--;
+if(time<0){clearInterval(x);document.getElementById('timer').innerHTML='OTP Expired';}
+},1000);
+}
+
+function verifyOTP(){
+var o=document.getElementById('otpInput').value;
+if(o===generatedOTP){alert('Login Successful ✅');closeLogin();}
+else{alert('Wrong OTP ❌');}
+}
+
+function openAdmission(){document.getElementById('admissionPopup').style.display='block';}
+function closeAdmission(){document.getElementById('admissionPopup').style.display='none';}
+
+function submitAdmission(){
+var n=document.getElementById('studentName').value;
+var c=document.getElementById('studentClass').value;
+var m=document.getElementById('studentMobile').value;
+var msg='New Admission%0AName: '+n+'%0AClass: '+c+'%0AMobile: '+m;
+window.open('https://wa.me/919517821493?text='+msg);
+alert('Admission Submitted Successfully 🎉');
+closeAdmission();
+}
+
+function openBatch(){document.getElementById('batchPopup').style.display='block';startTimer();}
+function closeBatch(){document.getElementById('batchPopup').style.display='none';}
+
+function payNow(){window.location.href='upi://pay?pa=9517821493@upi&pn=Ravi%20Prakash%20Shukla&am=500&cu=INR';}
+function paymentSuccess(){alert('Payment Successful ✅ Batch Unlocked 🎉');}
+
+function startTimer(){
+var t=300;
+var y=setInterval(function(){
+var min=Math.floor(t/60);
+var sec=t%60;
+document.getElementById('countdown').innerHTML='Offer Ends In '+min+':'+sec;
+t--;
+if(t<0){clearInterval(y);document.getElementById('countdown').innerHTML='Offer Expired';}
+},1000);
+}
+
+function openNotes(){document.getElementById('notesPopup').style.display='block';}
+function closeNotes(){document.getElementById('notesPopup').style.display='none';}
+function downloadNotes(){window.open('https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf');}
+
+function openBooks(){alert('Books Section Opened 📚');}
+function joinFreeBatch(){alert('Free Batch Joined Successfully 🎓');}
+
+function spinReward(){
+var arr=['Free Notes 📘','20% Discount 💰','Scholarship 🎯','Free Test 🏆'];
+var r=arr[Math.floor(Math.random()*arr.length)];
+document.getElementById('rewardText').innerHTML=r;
+}
+
+function openVideoVault(){
+var pass=prompt('Enter Password To Open Video Vault');
+if(pass=='4693'){
+document.getElementById('videoVaultPopup').style.display='block';
+}
+else{
+alert('Wrong Password ❌');
+}
+}
+
+function closeVideoVault(){
+document.getElementById('videoVaultPopup').style.display='none';
+}
+
+function uploadVideo(){
+var fileInput=document.getElementById('videoFile');
+
+if(fileInput.files.length>0){
+var file=fileInput.files[0];
+var reader=new FileReader();
+
+reader.onload=function(e){
+var fileURL=e.target.result;
+
+document.getElementById('uploadedVideos').innerHTML+=`
+<div style="background:#eef3ff;padding:12px;margin-top:10px;border-radius:12px;">
+<b>🎬 ${file.name}</b><br><br>
+<video controls style="width:100%;border-radius:10px;">
+<source src="${fileURL}" type="video/mp4">
+</video>
+</div>`;
+
+alert('Video Uploaded Successfully ✅');
+}
+
+reader.readAsDataURL(file);
+}
+else{
+alert('Please Select A Video');
+}
+}
+
+function openVideoCall(){
+document.getElementById('videoCallPopup').style.display='block';
+}
+
+function closeVideoCall(){
+document.getElementById('videoCallPopup').style.display='none';
+stopVideoCall();
+}
+
+let localStream;
+
+async function startVideoCall(){
+try{
+localStream=await navigator.mediaDevices.getUserMedia({video:true,audio:true});
+document.getElementById('localVideo').srcObject=localStream;
+alert('Video Call Started 📹');
+}
+catch(err){
+alert('Camera Permission Denied ❌');
+}
+}
+
+function stopVideoCall(){
+if(localStream){
+localStream.getTracks().forEach(track=>track.stop());
+}
+}
+
+function openVault(){
+var pass=prompt('Enter Password To Open Vault');
+if(pass=='590046'){
+document.getElementById('vaultPopup').style.display='block';
+}
+else{
+alert('Wrong Password ❌');
+}
+}
+
+function closeVault(){
+document.getElementById('vaultPopup').style.display='none';
+}
+
+function uploadDocument(){
+var fileInput=document.getElementById('docFile');
+
+if(fileInput.files.length>0){
+var file=fileInput.files[0];
+var reader=new FileReader();
+
+reader.onload=function(e){
+var fileURL=e.target.result;
+
+document.getElementById('uploadedDocs').innerHTML+=`
+<div style="background:#eef3ff;padding:12px;margin-top:10px;border-radius:12px;">
+<b>📄 ${file.name}</b><br><br>
+<a href="${fileURL}" target="_blank">
+<button style="padding:8px 15px;background:#004aad;color:white;border:none;border-radius:8px;cursor:pointer;">
+Open Document
+</button>
+</a>
+</div>`;
+
+alert('Document Uploaded Successfully ✅');
+}
+
+reader.readAsDataURL(file);
+}
+else{
+alert('Please Select A File');
+}
+}
+
+window.onload=function(){
+var voice=new SpeechSynthesisUtterance('Welcome To Prakash Tuition Classes');
+speechSynthesis.speak(voice);
+}
+</script>
+
+</body>
+</html>
